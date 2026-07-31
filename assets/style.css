@@ -273,3 +273,38 @@ footer{margin-top:auto}
 body{min-height:100vh;display:flex;flex-direction:column}
 main{flex:1}
 @media(max-width:700px){.footer-logo{width:128px;max-width:48vw}.phase-chooser-links a{flex:1 1 145px;justify-content:center}}
+
+
+/* v1.4 — методологија, термини и избор писма */
+.script-toggle{display:flex;flex:0 0 auto;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff;font-family:Inter,Arial,sans-serif}
+.script-toggle button{border:0;background:transparent;color:var(--wine-dark);padding:7px 10px;font-weight:700;cursor:pointer}
+.script-toggle button[aria-pressed="true"]{background:var(--wine);color:#fff}
+.prose-page{max-width:920px}.prose-page h2{margin:2.2em 0 .55em;font-size:1.65rem;color:var(--wine-dark);scroll-margin-top:90px}.prose-page h3{margin:1.7em 0 .5em;color:var(--wine)}.prose-page p,.prose-page li{font-size:1.04rem;line-height:1.8}.prose-page ul{padding-left:1.35rem}
+.chapter-toc{margin:0 0 2.5rem;padding:1.25rem;background:var(--blue-soft);border:1px solid var(--line);border-left:5px solid var(--yellow);border-radius:10px}.chapter-toc strong{display:block;margin-bottom:.8rem;font-family:Inter,Arial,sans-serif}.chapter-toc div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem 1rem}.chapter-toc a{color:var(--wine);text-decoration:none;font-size:.9rem}.chapter-toc a:hover{text-decoration:underline}.term-toc div{grid-template-columns:repeat(3,minmax(0,1fr))}
+.phase-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:1.5rem 0}.phase-card{padding:1.2rem;background:#fff;border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:10px;text-decoration:none;text-align:center}.phase-card strong{display:block;color:var(--wine);font-family:Inter,Arial,sans-serif;font-size:1.35rem}.phase-card span{color:var(--ink);font-weight:700}
+.section h2 a{color:inherit;text-decoration:none}.section h2 a:hover{color:var(--wine)}
+@media(max-width:1050px){.script-toggle{order:3;margin-left:auto}.nav{gap:14px}.term-toc div{grid-template-columns:repeat(2,minmax(0,1fr))}.phase-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.chapter-toc div,.term-toc div{grid-template-columns:1fr}.phase-grid{grid-template-columns:1fr 1fr}.script-toggle button{padding:6px 9px}.footer-logo{width:120px}}
+
+
+/* Search-result landing highlight */
+.atlas-search-target {
+  background: rgba(255, 214, 10, 0.22) !important;
+  outline: 3px solid rgba(255, 196, 0, 0.75);
+  outline-offset: 5px;
+  border-radius: 6px;
+  scroll-margin-top: 120px;
+  transition: background-color .25s ease, outline-color .25s ease;
+}
+mark.atlas-search-mark {
+  background: #ffd60a;
+  color: #102a43;
+  padding: 0 .12em;
+  border-radius: .15em;
+}
+.script-toggle button.is-active,
+.script-toggle button[aria-pressed="true"] {
+  background: #ffd60a;
+  color: #102a43;
+  font-weight: 700;
+}
