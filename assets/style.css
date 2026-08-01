@@ -308,3 +308,35 @@ mark.atlas-search-mark {
   color: #102a43;
   font-weight: 700;
 }
+
+
+/* Version 1.4.3: mobile overflow fix for long-form chapters */
+.page-layout,.content,.side,.prose-page,.case-full{min-width:0}
+.content p,.content li,.content h1,.content h2,.content h3,.content h4,
+.prose-page p,.prose-page li,.prose-page h1,.prose-page h2,.prose-page h3,.prose-page h4{
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+.content img,.content svg,.content video,.content iframe{max-width:100%;height:auto}
+.section-divider{border:0;border-top:1px solid var(--line);margin:2rem 0}
+@media(max-width:700px){
+  .page-layout{width:100%;gap:20px;padding-top:28px;padding-bottom:44px}
+  .page-layout>.content{width:100%;max-width:100%;padding:22px 18px;overflow:hidden}
+  .page-layout>.side{width:100%;max-width:100%;box-sizing:border-box}
+  .content p,.content li{font-size:1rem;line-height:1.68}
+  .content h2{font-size:1.42rem;line-height:1.22}
+  .content h3{font-size:1.13rem;line-height:1.28}
+  .forensic-rule{padding:18px;font-size:1.08rem}
+  .bad-example,.good-example{padding:12px 13px}
+}
+
+/* v2.0: дуге студије и табеле на малим екранима */
+.case-reader,.case-full{min-width:0;max-width:100%;}
+.case-full p,.case-full li,.case-full h1,.case-full h2,.case-full h3{overflow-wrap:anywhere;word-break:normal;}
+.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.25rem 0;}
+.content-table{width:100%;min-width:620px;border-collapse:collapse;}
+.content-table th,.content-table td{border:1px solid var(--line,#d8dee8);padding:.65rem;vertical-align:top;text-align:left;}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.25rem;}
+.case-card{border:1px solid var(--line,#d8dee8);border-radius:14px;padding:1.25rem;background:var(--surface,#fff);}
+.case-card h2{font-size:1.15rem;line-height:1.35;margin:.5rem 0;}
+.case-card h2 a{text-decoration:none;color:inherit;}
